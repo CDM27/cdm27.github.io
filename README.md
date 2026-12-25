@@ -49,7 +49,7 @@ PC 名单公布后，使用以下结构填写姓名、单位和主页：
 </ul>
 ```
 
-投稿入口为 <https://cmt3.research.microsoft.com/TRUST2027/>，已同步到首页、CFP 和 Paper Submission 页面。时区参考 [TRUST 2027 Authors Guidelines](https://eigtrust.acm.org/trust2027/authors-guidelines/)。用户已确认 workshop 采用与主会相同的稿件要求：ACM SIGCONF 双栏模板、推荐 5–6 页、最多 9 页（含附录，参考文献和 GenAI Usage Disclosure 不计入）、双盲审稿、PDF 投稿。Submission Guidelines 已据此更新，未设置单独的 short、SoK 或 position paper 类别。主会日期不适用于 CDM。
+投稿入口为 <https://cmt3.research.microsoft.com/TRUST2027/>，已同步到首页、CFP 和 Paper Submission 页面。时区参考 [TRUST 2027 Authors Guidelines](https://eigtrust.acm.org/trust2027/authors-guidelines/)。稿件采用 ACM SIGCONF 双栏模板，短文和扩展摘要 2 页，长文推荐 6 页、最多 9 页（含附录，参考文献和 GenAI Usage Disclosure 不计入）、双盲审稿、PDF 投稿。欢迎观点论文和负结果研究，提供 archival 和 non-archival 两种选择。主会日期不适用于 CDM。
 
 ## 需要后续确认的内容
 
