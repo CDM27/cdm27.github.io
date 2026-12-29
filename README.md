@@ -60,7 +60,7 @@ PC 名单公布后，使用以下结构填写姓名、单位和主页：
 | Technical Program、讲者和论文名单 | 待公布 | `program.html` |
 | 注册、交通、酒店和参会方式 | 待公布 | `venue.html` |
 
-CDM 投稿截止日期为 **December 24, 2026**，录用通知日期为 **January 15, 2027**，论文终稿截止日期为 **January 31, 2027**，议程及材料发布日期为 **February 5, 2027**。投稿截止时间为 **23:59 Pacific Standard Time (PST, UTC−8)**，对应 HTML `datetime="2026-12-24T23:59:00-08:00"`。更新投稿截止时间时请同步首页、CFP、Submission 和一页 PDF。**March 7–9, 2027** 是 ACM TRUST 2027 主会日期，列在首页、CFP、Venue 和一页 PDF 上。
+CDM 投稿截止日期为 **January 8, 2027**，录用通知日期为 **January 15, 2027**，论文终稿截止日期为 **January 31, 2027**，议程及材料发布日期为 **February 5, 2027**。投稿截止时间为 **23:59 Pacific Standard Time (PST, UTC−8)**，对应 HTML `datetime="2027-01-08T23:59:00-08:00"`。更新投稿截止时间时请同步首页、CFP、Submission 和一页 PDF。**March 7–9, 2027** 是 ACM TRUST 2027 主会日期，列在首页、CFP、Venue 和一页 PDF 上。
 
 CFP 中的 publication statement 按 proposal 和会议要求保留：录用论文将被考虑收入 proceedings，不应改写成所有录用论文均保证发表。
 
